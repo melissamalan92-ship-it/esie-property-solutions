@@ -8,7 +8,7 @@ import {
 import "./esie.css";
 
 const description =
-  "ESIE Property Solutions in Cape Town helps international buyers purchase property in South Africa, coordinating property, financial, legal and tax services.";
+  "ESIE Property Solutions in Cape Town helps international buyers purchase property in South Africa, connecting them with trusted property, financial, legal and tax specialists.";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://esiepropertysolutions.com"),

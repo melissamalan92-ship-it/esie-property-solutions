@@ -16,7 +16,7 @@ export default function Page() {
           <div className="wrap">
             <h1>Privacy policy</h1>
             <p className="pv-date">
-              Last updated 10 November 2026
+              Last updated 11 November 2026
             </p>
             <p className="lede">
               This policy explains how ESIE Property Solutions (“ESIE”, “we”)
@@ -29,12 +29,15 @@ export default function Page() {
             <div className="pv-body">
               <h2>Who we are</h2>
               <p>
-                ESIE Property Solutions is based in Cape Town, South Africa.
+                ESIE Property Solutions is a business owned and run by Melissa
+                Malan, based in Cape Town, South Africa. Melissa Malan is
+                responsible for your personal information under this policy.
                 You can reach us at <Mail />.
               </p>
               <p>
-                Our Information Officer is Melissa Malan, who you can contact
-                at the same email address about anything in this policy.
+                Melissa Malan is also our Information Officer, and you can
+                contact her at the same email address about anything in this
+                policy.
               </p>
 
               <h2>What we collect</h2>

@@ -815,7 +815,7 @@ footer{background:var(--dk2);color:var(--on-dk);overflow:hidden}
 .ph1 .acts .link-line.bk{color:var(--sand)}
 .ph1 .acts{gap:14px 34px}
 /* ---------- Pinned services ---------- */
-.svp{position:relative;height:calc(100svh + 7 * 42vh);background:var(--lt)}
+.svp{position:relative;height:calc(100svh + 6 * 42vh);background:var(--lt)}
 .svp-st{position:sticky;top:0;height:100svh;overflow:hidden}
 .svp-in{height:100%;display:grid;grid-template-rows:auto 1fr auto;padding-block:clamp(96px,12vh,120px) clamp(28px,5vh,48px)}
 .svp-top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:16px 60px}
@@ -1175,3 +1175,7 @@ footer .legal a{color:inherit;text-decoration:underline;text-underline-offset:3p
 
 /* Explore: show only the place name on the photo, not the count */
 #cap span{display:none!important}
+/* Explore: place features as one line of plain text, like the place name */
+.chips{bottom:30px;flex-wrap:nowrap;gap:0;max-width:none;color:#fff;text-shadow:0 1px 16px rgba(0,0,0,.35)}
+.chips span{padding:0;border-radius:0;background:none;color:inherit;-webkit-backdrop-filter:none;backdrop-filter:none;white-space:nowrap}
+.chips span+span::before{content:"·";margin:0 10px;opacity:.8}
