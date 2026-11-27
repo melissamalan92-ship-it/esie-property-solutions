@@ -6,8 +6,8 @@
   --sage:#5D5B45; --sage-2:#77745A; --sage-deep:#3F3E2D;
   --ink:#24211C; --ink-soft:#615B51; --line:rgba(36,33,28,.13);
   --on-sage:#EEEADD; --on-sage-dim:rgba(238,234,221,.74);
-  --display:"Urbanist","Hanken Grotesk","Helvetica Neue",Arial,sans-serif;
-  --body:"Hanken Grotesk","Helvetica Neue",Arial,sans-serif;
+  --display:var(--font-urbanist),var(--font-hanken),"Helvetica Neue",Arial,sans-serif;
+  --body:var(--font-hanken),"Helvetica Neue",Arial,sans-serif;
   --xl:clamp(2.3rem,4.8vw,4.4rem); --lg:clamp(1.8rem,3.2vw,2.9rem); --md:clamp(1.3rem,1.8vw,1.65rem);
   --ease:cubic-bezier(.19,1,.22,1); --ease2:cubic-bezier(.65,0,.35,1);
   --gut:max(24px,env(safe-area-inset-left,0px)); --gutR:max(24px,env(safe-area-inset-right,0px));
@@ -443,7 +443,7 @@ footer{background:var(--sage-deep);color:var(--on-sage)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.lit .w{opacity:1}}
 
 /* ====================== Kayuna-inspired layer ====================== */
-:root{--head:"Urbanist","Hanken Grotesk","Helvetica Neue",Arial,sans-serif;--dk:#37352A;--dk2:#2B2A21;--lt:#EEEBE4;--on-dk:#ECE8DD;--on-dk-dim:rgba(236,232,221,.62);--line-dk:rgba(236,232,221,.16)}
+:root{--head:var(--font-urbanist),var(--font-hanken),"Helvetica Neue",Arial,sans-serif;--dk:#37352A;--dk2:#2B2A21;--lt:#EEEBE4;--on-dk:#ECE8DD;--on-dk-dim:rgba(236,232,221,.62);--line-dk:rgba(236,232,221,.16)}
 body{background:var(--lt)}
 .view:not([data-view="explore"]) h1,.view:not([data-view="explore"]) h2,.view:not([data-view="explore"]) h3,.view:not([data-view="explore"]) h4,footer h2{font-family:var(--head);font-weight:300;letter-spacing:0}
 .view:not([data-view="explore"]) em{font-family:var(--display);font-weight:250;font-style:normal;letter-spacing:0}
@@ -1179,3 +1179,38 @@ footer .legal a{color:inherit;text-decoration:underline;text-underline-offset:3p
 .chips{bottom:30px;flex-wrap:nowrap;gap:0;max-width:none;color:#fff;text-shadow:0 1px 16px rgba(0,0,0,.35)}
 .chips span{padding:0;border-radius:0;background:none;color:inherit;-webkit-backdrop-filter:none;backdrop-filter:none;white-space:nowrap}
 .chips span+span::before{content:"·";margin:0 10px;opacity:.8}
+
+/* Services cards and FAQ answers are all in the page for search engines; only the chosen ones show */
+#pkCard>.pk-in[hidden],#fqList>li[hidden]{display:none}
+/* Guide pages (/guides): the privacy page's reading layout, with numbered steps, links and a related-guides list */
+.gd .pv-body ol{padding-left:1.3em;list-style:decimal}
+.gd .pv-body ol li{padding-left:.3em}
+.gd-link{color:var(--ink);text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:4px;transition:text-decoration-color .3s}
+.gd-link:hover{text-decoration-color:var(--sage)}
+.gd-fine{margin-top:48px!important;font-size:.8125rem}
+.gd-more{margin-top:72px;padding-top:32px;border-top:1px solid var(--line);display:grid;gap:18px}
+.gd-more ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:14px 30px}
+.gd-list h2 a{text-decoration:none}
+.crumbs a{color:inherit}
+/* "Read the guide" inside a service card (dark panel) */
+.pk-in .link-line{color:var(--on-dk);justify-self:start;margin-top:6px}
+/* Footer with a Guides column */
+@media (min-width:761px){.ft{grid-template-columns:1.5fr 1fr 1.2fr 1fr}}
+
+/* home: free guides to download */
+.gdl{background:var(--paper);padding-block:clamp(80px,9vw,130px)}
+.gdl-in{display:grid;grid-template-columns:1fr 2fr;gap:clamp(32px,5vw,80px);align-items:start}
+.gdl-head{display:grid;gap:18px}
+.gdl-head h2{font-size:clamp(1.9rem,3vw,2.8rem);line-height:1.08;max-width:12ch}
+.gdl-head p{max-width:34ch}
+.gdl-cards{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,2.5vw,36px)}
+.gdl-card{display:grid;grid-template-columns:minmax(0,42%) 1fr;gap:22px;align-items:start;color:var(--ink);text-decoration:none}
+.gdl-card img{display:block;width:100%;height:auto;box-shadow:0 18px 40px -22px #24211C;transition:transform .8s var(--ease)}
+.gdl-card:hover img{transform:translateY(-6px)}
+.gdl-txt{display:grid;gap:12px;align-content:start}
+.gdl-k{font:500 .6875rem/1.4 var(--body);letter-spacing:.16em;text-transform:uppercase;color:var(--sage-2)}
+.gdl-txt h3{font-size:1.3rem;line-height:1.2}
+.gdl-txt p{color:var(--ink-soft);font-size:.9375rem;line-height:1.55;margin:0}
+.gdl-txt .link-line{justify-self:start;margin-top:4px}
+@media (max-width:1100px){.gdl-in{grid-template-columns:1fr}.gdl-head h2{max-width:none}}
+@media (max-width:700px){.gdl-cards{grid-template-columns:1fr}.gdl-card{grid-template-columns:120px 1fr}}
