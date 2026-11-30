@@ -1246,3 +1246,10 @@ footer .legal a{color:inherit;text-decoration:underline;text-underline-offset:3p
 @media (max-width:1100px){.gd-rel .gd-cards{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media (max-width:900px){.gd-grid{grid-template-columns:1fr}.gd-side{position:static}.gd-call{display:none}}
 @media (max-width:860px){.gd-cards,.gd-rel .gd-cards{grid-template-columns:1fr}.gd-card,.gd-rel .gd-card{aspect-ratio:16/10}.gd-card .rc-in p{display:none}.gd-card::after{background:linear-gradient(180deg,rgba(30,28,22,0) 25%,rgba(30,28,22,.85))}}
+
+/* Explore: more room under the header on wide screens (Joe, 30 Nov) */
+@media (min-width:961px){
+  [data-view="explore"] .hero{height:auto;min-height:clamp(680px,100svh,960px)}
+  [data-view="explore"] .h-txt{justify-content:flex-start;padding-top:clamp(140px,11vw,165px)}
+  [data-view="explore"] .h-img{margin-top:clamp(140px,11vw,165px)}
+}
