@@ -45,7 +45,7 @@ export const guides: Guide[] = [
           "Arrange the money. If you are borrowing, a [non-resident mortgage](/guides/non-resident-mortgages-in-south-africa) usually covers part of the price, with the rest paid from funds brought in from abroad through an authorised dealer, usually a bank.",
           "Find the property. Property sourcing, estate agent introductions, market research and due diligence, so you know what you are buying before you commit.",
           "Choose how you will own it: in your own name, through a company or through a trust. [Each option](/guides/own-name-company-or-trust) has different implications for tax, estate planning and administration.",
-          "Make an offer. Contracts are checked before you sign, and the legal requirements are explained in plain terms.",
+          "Make an offer, with assistance on the contracts and legal requirements before you sign.",
           "Transfer and registration. A conveyancer handles the transfer and registers the property in the new owner's name at the deeds office.",
           "Owning. Tax, accounting and, one day, taking money out again when you sell. See [tax for foreign owners](/guides/property-tax-for-foreign-owners).",
         ],
@@ -102,7 +102,7 @@ export const guides: Guide[] = [
       {
         h2: "What a bank will want to see",
         p: [
-          "Expect the usual checks for any home loan: who you are, where you live, what you earn and the property you are buying. Because you live abroad, the bank will also look at how the rest of the money will reach South Africa. Our financial partners tell you exactly what their bank asks for, so you can prepare it in one go.",
+          "Expect the usual checks for any home loan: who you are, where you live, what you earn and the property you are buying. Because you live abroad, the bank will also look at how the rest of the money will reach South Africa. Our financial partners can assess what is realistic for you.",
         ],
       },
       {
@@ -149,7 +149,7 @@ export const guides: Guide[] = [
       {
         h2: "Currency exchange",
         p: [
-          "Your purchase is in rand, so the exchange rate on the day the money moves affects what the property costs you. Our foreign exchange partners guide you through when and how to transfer.",
+          "Your purchase is in rand, so the exchange rate on the day the money moves affects what the property costs you. Our foreign exchange partners guide you through it.",
         ],
       },
       {
@@ -202,7 +202,7 @@ export const guides: Guide[] = [
       {
         h2: "How ESIE helps",
         p: [
-          "Our specialists help you choose the structure that suits your goals, before you sign, because changing it later is harder. Read more about [tax for foreign owners](/guides/property-tax-for-foreign-owners).",
+          "Our specialists help you choose the structure that suits your goals. Read more about [tax for foreign owners](/guides/property-tax-for-foreign-owners).",
           help,
         ],
       },
@@ -221,7 +221,7 @@ export const guides: Guide[] = [
       {
         h2: "When you buy",
         p: [
-          "Transfer duty is charged on a sliding scale. Some purchases carry VAT instead, so we check which applies to the property you are buying, and outline the expected costs early.",
+          "Transfer duty is charged on a sliding scale. Some purchases carry VAT instead. We outline the expected costs early so there are no surprises, and our tax partners explain what applies to you.",
         ],
       },
       {
