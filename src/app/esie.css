@@ -1253,3 +1253,8 @@ footer .legal a{color:inherit;text-decoration:underline;text-underline-offset:3p
   [data-view="explore"] .h-txt{justify-content:flex-start;padding-top:clamp(140px,11vw,165px)}
   [data-view="explore"] .h-img{margin-top:clamp(140px,11vw,165px)}
 }
+
+/* Explore: the area guide on its own (Joe, 30 Nov) */
+.gdl-one{background:var(--lt);padding-top:clamp(10px,2vw,30px)}
+.gdl-one .gdl-cards{grid-template-columns:minmax(0,600px)}
+.gdl-one .gdl-head .link-line{justify-self:start}

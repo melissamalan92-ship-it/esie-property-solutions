@@ -3,6 +3,7 @@
 // build after loading, so the pages look the same; the script now only shows and hides what's already there.
 import { areas, faqs, faqTopics, serviceOrder, services } from "./esie-content";
 import { guides } from "./guides-content";
+import { esieViews } from "./esie-markup";
 
 const esc = (s: string) =>
   s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
@@ -19,7 +20,8 @@ function guideLink(service: number): string {
 }
 
 /** The six area write-ups on the Explore page, in the layout esie.js used to build (classes chap, cgrid, facts). */
-function areaChapters(): string {
+// Kept for the follow-up (one short entry for every place); not on the page for now.
+export function areaChapters(): string {
   const img = (k: string) => `/images/${k}.jpg`;
   return areas
     .map(
@@ -34,6 +36,16 @@ function areaChapters(): string {
 </div></article>`,
     )
     .join("");
+}
+
+/** The area guide download from the home page, on its own, with a link to the written guides. */
+function areaGuide(): string {
+  const card = esieViews.home.match(/<a class="gdl-card rv" href="\/downloads\/ESIE-area-guide[\s\S]*?<\/a>/)?.[0];
+  if (!card) throw new Error("esie-server-content: couldn't find the area guide card on the home page");
+  return `<section class="gdl gdl-one"><div class="wrap gdl-in">
+ <div class="gdl-head rv"><h2>Free guide to download</h2><p class="dim">Read it in your own time, then get in touch to arrange your introductory call.</p><a href="/guides" class="link-line">More guides for international buyers <span class="ar">→</span></a></div>
+ <div class="gdl-cards">${card}</div>
+</div></section>`;
 }
 
 function serviceCards(): string {
@@ -75,10 +87,13 @@ export function withServerContent(view: string, html: string): string {
     );
   }
   if (view === "explore") {
+    // The six area write-ups are held back for now (Joe, 30 Nov: only six of twenty places had one, so the page
+    // read unevenly). Until every place has the same short entry, Explore points to the area guide PDF instead,
+    // using the home page's own card so the wording stays in one place.
     return replaceOnce(
       html,
       /(<section class="cta-band" style="background:var\(--cream\)">\s*<div class="wrap"><h2>Found the place)/,
-      `<section class="chapters" aria-label="Areas"><div id="chapters">${areaChapters()}</div></section>\n  $1`,
+      `${areaGuide()}\n  $1`,
       "the Explore page's closing band",
     );
   }
