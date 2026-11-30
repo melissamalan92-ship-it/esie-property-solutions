@@ -43,7 +43,7 @@ export const guides: Guide[] = [
         ol: [
           "Plan. Decide what the property is for (a holiday home, an investment or a move) and which areas you are drawn to. Our [guide to the areas](/explore) is a good place to start.",
           "Arrange the money. If you are borrowing, a [non-resident mortgage](/guides/non-resident-mortgages-in-south-africa) usually covers part of the price, with the rest paid from funds brought in from abroad through an authorised dealer, usually a bank.",
-          "Find the property. Property sourcing, estate agent introductions, market research and due diligence, so you know what you are buying before you commit.",
+          "Find the property. Property sourcing, estate agent introductions, market research and due diligence.",
           "Choose how you will own it: in your own name, through a company or through a trust. [Each option](/guides/own-name-company-or-trust) has different implications for tax, estate planning and administration.",
           "Make an offer, with assistance on the contracts and legal requirements before you sign.",
           "Transfer and registration. A conveyancer handles the transfer and registers the property in the new owner's name at the deeds office.",
@@ -96,13 +96,7 @@ export const guides: Guide[] = [
       {
         h2: "How much will a bank lend?",
         p: [
-          "A non-resident home loan usually covers a portion of the purchase price, with the balance paid from funds brought in from abroad. How much depends on the bank, the property and your own finances, so it is worth knowing early, before you make an offer.",
-        ],
-      },
-      {
-        h2: "What a bank will want to see",
-        p: [
-          "Expect the usual checks for any home loan: who you are, where you live, what you earn and the property you are buying. Because you live abroad, the bank will also look at how the rest of the money will reach South Africa. Our financial partners can assess what is realistic for you.",
+          "A non-resident home loan usually covers a portion of the purchase price, with the balance paid from funds brought in from abroad. Terms vary by bank and by your circumstances, and our financial partners can assess what is realistic for you.",
         ],
       },
       {
@@ -137,25 +131,25 @@ export const guides: Guide[] = [
       {
         h2: "How the money comes in",
         p: [
-          "Funds are transferred through an authorised dealer, usually a bank. South Africa has exchange-control requirements, so the way money arrives matters as much as the amount.",
+          "Funds are transferred through an authorised dealer, usually a bank, in line with South Africa's exchange-control requirements.",
         ],
       },
       {
         h2: "Why the records matter",
         p: [
-          "Keeping the right records when money comes in makes it simpler to take proceeds out again in future, whether that is rent while you own the property or the proceeds when you sell. It is much easier to get this right at the start than to rebuild the paper trail years later.",
+          "Keeping the right records when money comes in makes it simpler to take proceeds out again in future.",
         ],
       },
       {
         h2: "Currency exchange",
         p: [
-          "Your purchase is in rand, so the exchange rate on the day the money moves affects what the property costs you. Our foreign exchange partners guide you through it.",
+          "Currency exchange is part of our finance services. Our foreign exchange partners guide you through it.",
         ],
       },
       {
         h2: "Taking money out again",
         p: [
-          "Repatriation means taking money back out of South Africa, for example after a sale. With the right records from the start, it follows the same route back through an authorised dealer.",
+          "Repatriation means taking money back out of South Africa, for example after a sale. The right records from when the money came in make it simpler.",
         ],
       },
       {
@@ -221,25 +215,25 @@ export const guides: Guide[] = [
       {
         h2: "When you buy",
         p: [
-          "Transfer duty is charged on a sliding scale. Some purchases carry VAT instead. We outline the expected costs early so there are no surprises, and our tax partners explain what applies to you.",
+          "Transfer duty is charged on a sliding scale. We outline the expected costs early so there are no surprises, and our tax partners explain what applies to you.",
         ],
       },
       {
         h2: "While you own it",
         p: [
-          "If you let the property, rental income may be taxable in South Africa and possibly in your home country. If you own through a company, dividends tax can apply when the company pays money out.",
+          "If you let the property, rental income may be taxable in South Africa and possibly in your home country. Our tax partners explain what applies to you.",
         ],
       },
       {
         h2: "When you sell",
         p: [
-          "Capital gains when you sell may be taxable in South Africa and possibly in your home country. Keeping records from the day you buy, including how the money came in, makes the sale and [taking the proceeds out](/guides/moving-money-to-buy-property-in-south-africa) simpler.",
+          "Capital gains when you sell may be taxable in South Africa and possibly in your home country. Keeping the right records when money comes in makes it simpler to [take proceeds out again](/guides/moving-money-to-buy-property-in-south-africa).",
         ],
       },
       {
         h2: "Accounts and returns",
         p: [
-          "A company or trust that owns property has its own obligations each year: annual financial statements, statutory returns and secretarial declarations. See [your own name, a company or a trust](/guides/own-name-company-or-trust).",
+          "If a company or trust owns the property, our accounting services cover bookkeeping, annual financial statements, statutory returns and secretarial declarations. See [your own name, a company or a trust](/guides/own-name-company-or-trust).",
         ],
       },
       {
@@ -275,13 +269,13 @@ export const guides: Guide[] = [
       {
         h2: "Letting it out while you're away",
         p: [
-          "Many holiday-home owners let their property when they are not using it. Rental income may be taxable in South Africa and possibly in your home country, so it is worth planning before you buy. See [tax for foreign owners](/guides/property-tax-for-foreign-owners).",
+          "If you let the property when you are not using it, rental income may be taxable in South Africa and possibly in your home country. Our tax partners explain what applies to you. See [tax for foreign owners](/guides/property-tax-for-foreign-owners).",
         ],
       },
       {
         h2: "Paying for it",
         p: [
-          "You can buy with your own funds, or with a [non-resident mortgage](/guides/non-resident-mortgages-in-south-africa) covering part of the price. Either way, the money comes in through an authorised dealer, and keeping the records makes it simpler to take money out later.",
+          "You can buy with your own funds, or with a [non-resident mortgage](/guides/non-resident-mortgages-in-south-africa) covering part of the price. Either way, funds are transferred through an authorised dealer, and keeping the right records makes it simpler to take proceeds out again in future.",
         ],
       },
       {
