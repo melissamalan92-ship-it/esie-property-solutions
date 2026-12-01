@@ -40,7 +40,7 @@ export function areaChapters(): string {
 
 /** The area guide download from the home page, on its own, with a link to the written guides. */
 function areaGuide(): string {
-  const card = esieViews.home.match(/<a class="gdl-card rv" href="\/downloads\/ESIE-area-guide[\s\S]*?<\/a>/)?.[0];
+  const card = esieViews.home.match(/<a class="gdl-card rv" href="\/downloads\/ESIE-Summer-Area-Guide[\s\S]*?<\/a>/)?.[0];
   if (!card) throw new Error("esie-server-content: couldn't find the area guide card on the home page");
   return `<section class="gdl gdl-one"><div class="wrap gdl-in">
  <div class="gdl-head rv"><h2>Free guide to download</h2><p class="dim">Read it in your own time, then get in touch to arrange your introductory call.</p><a href="/guides" class="link-line">More guides for international buyers <span class="ar">→</span></a></div>
