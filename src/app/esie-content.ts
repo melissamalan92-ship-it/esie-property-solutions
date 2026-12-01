@@ -90,7 +90,7 @@ export const faqs: [string, string][] = [
   ],
   [
     "What does ESIE charge?",
-    "After the introductory call we send a personalised quote based only on the services you need, with a clear and transparent scope."
+    "After the introductory call, we introduce you to the specialists you need. Each one explains their costs before you commit, so you always know what you're paying for."
   ],
   [
     "What costs are there besides the purchase price?",

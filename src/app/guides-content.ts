@@ -19,7 +19,7 @@ export type Guide = {
 };
 
 const help =
-  "Email us about your plans and we'll arrange a short introductory call. We'll talk you through the process, then send a clear quote for only the services you need.";
+  "Email us about your plans and we'll arrange a short introductory call. We'll talk you through the process, then connect you with the specialists you need, who explain their costs.";
 
 export const guides: Guide[] = [
   {

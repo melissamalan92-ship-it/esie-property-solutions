@@ -123,7 +123,7 @@ export function Footer() {
           <h2>Let&apos;s find your place in South Africa</h2>
           <p>
             Email us to arrange a short introductory call. We&apos;ll give you a
-            clear picture of the process, then a personalised quote.
+            clear picture of the process, then connect you with the right specialists.
           </p>
           <a href="/contact" className="btn lt">
             {cta} <span className="ar">→</span>

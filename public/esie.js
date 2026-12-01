@@ -24,7 +24,7 @@ const services=DATA.services.map((s,k)=>({i:["acq", "fin", "legal", "st", "tax",
 const steps=[
  ['Email us','Tell us about your plans to buy in Cape Town: where you live, what you have in mind and when.'],
  ['Introductory call','We talk you through your options and the whole process. You come away with a clear picture.'],
- ['Approach & quote','Choose the services you need. We send a clear, personalised quote.'],
+ ['Choose & connect','Choose the services you need. We introduce you to the right specialists, who explain their costs.'],
  ['Coordinated support','We bring in the right professionals and guide you step by step.']
 ];
 const why=[['International focus','Support designed for buyers purchasing South African property from abroad.'],['A specialist in every field','Access to trusted experts across property, finance, legal, tax and accounting specialists.'],['Personal approach','Guidance shaped around your needs, with clear steps and a transparent scope.']];
@@ -38,7 +38,7 @@ const gallery=[['interior','Garden living','Southern Suburbs'],['mtnroom','City 
 const tile=(s,i,full,cls='')=>`<article class="tile ${cls}"><div class="top"><span class="n tab">0${i+1}</span>${ic[s.i]}</div><h3>${s.t}</h3><p>${s.s}</p>${full?`<ul>${s.l.map(x=>`<li>${x}</li>`).join('')}</ul>`:''}</article>`;
 $$('[data-bento]').forEach(el=>{const full=el.dataset.bento==='full';
   const img=`<div class="tile img"><div class="frame"><img src="${IMG[full?'lion':'walk']}" alt="" loading="lazy"></div><p class="cap">${full?'A trusted specialist for every step.':'The right specialist, from first email to final registration.'}</p></div>`;
-  const cta=`<div class="tile cta"><h3>Not sure what you need?</h3><p>Not every buyer needs every service. On our introductory call we recommend the right mix and quote for exactly that.</p><a href="/contact" class="link-line">Request a call</a></div>`;
+  const cta=`<div class="tile cta"><h3>Not sure what you need?</h3><p>Not every buyer needs every service. On our introductory call we recommend the right mix for you.</p><a href="/contact" class="link-line">Request a call</a></div>`;
   el.innerHTML=img+services.map((s,i)=>tile(s,i,full,i===4?'wide':'')).join('')+cta;
 });
 $$('[data-steps]').forEach(el=>el.insertAdjacentHTML('beforeend',steps.map((s,i)=>`<div class="stp${i===0?' on':''}"><span class="k">Step 0${i+1}</span><h3>${s[0]}</h3><p>${s[1]}</p></div>`).join('')));
@@ -166,7 +166,7 @@ $$('[data-sv]').forEach((el,k)=>{
     const b=e.target.closest('.row>button');if(b){const r=b.parentElement;if(r.classList.contains('open'))return;$$('.row',el).forEach(x=>{x.classList.remove('open');x.firstChild.setAttribute('aria-expanded','false')});r.classList.add('open');b.setAttribute('aria-expanded','true')}});
 });
 const hwImg=['marina','bedroom','interior','fresnaye'];
-const hwLbl=['Step 01 · Email us','Step 02 · Introductory call','Step 03 · Approach & quote','Step 04 · Coordinated support'];
+const hwLbl=['Step 01 · Email us','Step 02 · Introductory call','Step 03 · Choose & connect','Step 04 · Coordinated support'];
 $$('[data-hw]').forEach(el=>{
   el.innerHTML=`<div class="hw-grid"><div class="hw-l"><div><h2>It all starts with one email</h2></div>
    <ul class="hw-list">${steps.map((st,i)=>`<li><button type="button" aria-pressed="${i===0}" data-i="${i}"><small>0${i+1}</small>${st[0]}</button></li>`).join('')}</ul>

@@ -16,7 +16,7 @@ export default function Page() {
           <div className="wrap">
             <h1>Privacy policy</h1>
             <p className="pv-date">
-              Last updated 11 November 2026
+              Last updated 1 December 2026
             </p>
             <p className="lede">
               This policy explains how ESIE Property Solutions (“ESIE”, “we”)
@@ -63,7 +63,7 @@ export default function Page() {
               <h2>How we use it</h2>
               <ul>
                 <li>To reply to your enquiry and arrange your introductory call.</li>
-                <li>To prepare your quote and coordinate the services you choose.</li>
+                <li>To introduce you to the specialists for the services you choose.</li>
                 <li>To keep the records the law requires.</li>
               </ul>
               <p>
