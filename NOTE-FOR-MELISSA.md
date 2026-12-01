@@ -43,7 +43,7 @@ netlify deploy --build --prod
 - **Joe's further changes:**
   - step 3 is "Choose & connect";
   - specialists explain the costs;
-  - an offer "could" complete in the new year;
+  - an offer "could" complete in the new year; a bank's rate could differ from prime; banks "generally cap lending to non-residents at half the price", and whether you qualify is up to each bank;
   - "Images are illustrative".
 - **New file names:**
   - `public/downloads/ESIE-Summer-Guide-2026-2027.pdf` (buying guide, 12 pages);
